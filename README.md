@@ -1,106 +1,52 @@
-# Hi, I'm Muhammad Ilyas 👋  
+<div align="center">
 
-I'm a developer who enjoys learning by building. My interests span web applications, browser extensions, Linux, automation, UI/UX design, and cybersecurity. I like understanding how systems work under the hood and turning ideas into practical software.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:0EA5E9,100:2563EB&height=210&section=header&text=Muhammad%20Ilyas&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Developer%20who%20learns%20by%20building&descAlignY=57&animation=fadeIn" alt="Muhammad Ilyas, developer who learns by building">
 
-I don't claim to know everything. Instead, I focus on building, experimenting, documenting what I learn, and continuously improving with every project.
+<a href="https://root-ilyas.vercel.app"><img src="https://img.shields.io/badge/Portfolio-10B981?style=flat&logo=vercel&logoColor=white" height="24" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/muhammad-ilyas-18b68831a/"><img src="https://img.shields.io/badge/LinkedIn-0EA5E9?style=flat" height="24" alt="LinkedIn"></a> <a href="https://x.com/ilyas_root"><img src="https://img.shields.io/badge/X-2563EB?style=flat&logo=x&logoColor=white" height="24" alt="X"></a> <a href="https://instagram.com/ilyas.root"><img src="https://img.shields.io/badge/Instagram-14B8A6?style=flat&logo=instagram&logoColor=white" height="24" alt="Instagram"></a>
 
-##  Contact & Socials
-<p align="left">
-<a href="https://instagram.com/ilyas.root" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40"/>
-</a>
-<a href="https://x.com/ilyas_root" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="30" width="40"/>
-</a>
-</p>
+</div>
 
-##  Areas of Focus
+## Top Projects
 
-- Linux System Internals & Administration
-- Networking & Security Fundamentals
-- Ethical Hacking & Security Research
-- Virtualization & Home Lab Environments
-- Bash Scripting & Automation
-- Full-Stack Web Development
-- Browser Extension Development
-- UI/UX Design
-- Developer Tools & Personal Utilities
-- Open Source Projects
-- Experimental Software
+<div align="center">
 
-##  Tech Stack
-**Languages**
+| Project | About | Links |
+| :--- | :--- | :--- |
+| **MultiPlayer** | Android video and music player | <a href="https://github.com/root-ilyas/multiplayer"><img src="https://img.shields.io/badge/Code-2563EB?style=flat&logo=github&logoColor=white" height="24" alt="Code"></a> |
+| **SVG Hub** | 32,000+ icons in any colour | <a href="https://github.com/root-ilyas/svg-hub"><img src="https://img.shields.io/badge/Code-2563EB?style=flat&logo=github&logoColor=white" height="24" alt="Code"></a> |
+| **MediaDrip** | Media downloader for Windows | <a href="https://mediadrip.vercel.app"><img src="https://img.shields.io/badge/Website-10B981?style=flat&logo=vercel&logoColor=white" height="24" alt="Website"></a> <a href="https://github.com/root-ilyas/mediadrip"><img src="https://img.shields.io/badge/Code-2563EB?style=flat&logo=github&logoColor=white" height="24" alt="Code"></a> |
+| **BLNKS** | Private media sharing | <a href="https://blnks.vercel.app"><img src="https://img.shields.io/badge/Website-10B981?style=flat&logo=vercel&logoColor=white" height="24" alt="Website"></a> |
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+<a href="https://root-ilyas.vercel.app/mywork"><img src="https://img.shields.io/badge/See_all_projects-10B981?style=flat" height="24" alt="See all projects"></a>
 
-**Web Development**
+</div>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+## Tech Stack
 
-**Linux & Security**
+<div align="center">
 
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2A2A2A?style=for-the-badge&logo=metasploit&logoColor=white)
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=js,ts,python,kotlin,dart,c,cpp,bash,html,css&theme=dark&perline=10" alt="JavaScript, TypeScript, Python, Kotlin, Dart, C, C++, Bash, HTML, CSS">
 
+**Web and backend**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nextjs,react,tailwind,vite,supabase,firebase,mongodb,mysql,postgres,vercel&theme=dark&perline=10" alt="Node.js, Express, Next.js, React, Tailwind, Vite, Supabase, Firebase, MongoDB, MySQL, PostgreSQL, Vercel">
 
-**Databases & Deployment**
+**Apps, games and design**<br>
+<img src="https://skillicons.dev/icons?i=androidstudio,flutter,electron,godot,blender,figma,ps,ai&theme=dark&perline=10" alt="Android Studio, Flutter, Electron, Godot, Blender, Figma, Photoshop, Illustrator">
 
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+**Systems and tools**<br>
+<img src="https://skillicons.dev/icons?i=linux,kali,windows,docker,git,github,vscode&theme=dark&perline=10" alt="Linux, Kali, Windows, Docker, Git, GitHub, VS Code">
 
-**Developer Tools**
+<img src="https://img.shields.io/badge/Claude-10B981?style=flat&logo=claude&logoColor=white" height="24" alt="Claude"> <img src="https://img.shields.io/badge/Wireshark-0EA5E9?style=flat&logo=wireshark&logoColor=white" height="24" alt="Wireshark"> <img src="https://img.shields.io/badge/Burp_Suite-2563EB?style=flat&logo=burpsuite&logoColor=white" height="24" alt="Burp Suite"> <img src="https://img.shields.io/badge/Metasploit-14B8A6?style=flat&logo=metasploit&logoColor=white" height="24" alt="Metasploit"> <img src="https://img.shields.io/badge/VirtualBox-2563EB?style=flat&logo=virtualbox&logoColor=white" height="24" alt="VirtualBox"> <img src="https://img.shields.io/badge/VMware-0EA5E9?style=flat&logo=vmware&logoColor=white" height="24" alt="VMware">
 
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+</div>
 
----
+## Activity
 
-## Featured Projects
+<div align="center">
 
-### MediaDrip
-> A modern media downloading platform Apps (Curently only availble for Windows) supporting multiple sources with a clean and responsive interface.
+<img src="https://streak-stats.demolab.com/?user=root-ilyas&hide_border=true&border_radius=8&background=0D1117&ring=10B981&fire=0EA5E9&currStreakLabel=10B981&sideNums=0EA5E9&currStreakNum=FFFFFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak">
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github)](https://github.com/root-ilyas/mediadrip)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:0EA5E9,100:2563EB&height=110&section=footer" alt="">
 
-[![Live On](https://img.shields.io/badge/Live-Site-000000?style=for-the-badge&logo=vercel)](https://mediadrip.vercel.app)
-
----
-
-### BLNKS
-> A Website built for sharing media files privately.
-
-[![Live On](https://img.shields.io/badge/Live-Site-000000?style=for-the-badge&logo=vercel)](https://blnks.vercel.app)
-
----
-[![Readme Quotes](https://github-readme-cyber-quotes.vercel.app/api?type=horizontal&theme=dark)](https://github.com/hackelite01/github-readme-cyber-quotes)
-
----
-
-##  GitHub Stats
-![](https://github-readme-streak-stats.herokuapp.com/?user=root-ilyas&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=root-ilyas&theme=dark&hide_border=false&layout=compact)
-
-
-
-
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=root-ilyas&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
-
-
-
+</div>
